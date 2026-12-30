@@ -2,29 +2,63 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Likhon Sheikh</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Likhon Sheikh: developer building open-source projects from Bangladesh.">
+<meta name="theme-color" content="#0b0d17">
+<title>Likhon Sheikh | Developer</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#0b0d17;color:#e8eaf2;font-family:system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:68rem;margin:0 auto;padding:0 max(1.25rem,env(safe-area-inset-left))}
+nav{position:absolute;inset:0 0 auto}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1.25rem}
+nav .links{display:flex;gap:1.1rem;font-size:.92rem;color:#b7bbcd}
+.cover{min-height:100vh;min-height:100svh;display:flex;align-items:center;background:radial-gradient(circle at 80% 15%,#5b2a86 0,transparent 45%),radial-gradient(circle at 10% 85%,#0f6b6b 0,transparent 45%),#0b0d17}
+.tag{color:#5eead4;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,11vw,5.5rem);line-height:1.05;margin:.6rem 0 1rem}
+.lead{max-width:34rem;color:#c3c7d9;font-size:clamp(1rem,3.5vw,1.2rem)}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{padding:.8rem 1.4rem;border-radius:999px;border:1px solid #ffffff33;font-weight:600}
+.btn.main{background:#5eead4;color:#08201d;border-color:#5eead4}
+section{padding:4.5rem 0}
+h2{font-size:1.8rem;margin-bottom:1.5rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
+.card{display:block;padding:1.5rem;border-radius:1rem;background:#151829;border:1px solid #ffffff14;transition:.2s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:#5eead4}
+.card h3{margin-bottom:.4rem}
+.card p,.muted{color:#aeb3c7}
+.card small{display:inline-block;margin-top:1rem;color:#5eead4}
+.panel{padding:1.75rem;border-radius:1rem;background:linear-gradient(135deg,#1d1f36,#151829);border:1px solid #ffffff14}
+.panel .btns{margin-top:1.25rem}
+footer{border-top:1px solid #ffffff14;padding:2rem 0;color:#8b90a6;font-size:.88rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
 </head>
 <body>
-<nav><a href="./">Home</a><a href="copyright/">Gallery and Copyright</a></nav>
+<nav><div class="wrap"><b>Likhon Sheikh</b><div class="links"><a href="#projects">Projects</a><a href="copyright/">Copyright</a><a href="#contact">Contact</a></div></div></nav>
+<header class="cover"><div class="wrap">
+<p class="tag">Developer from Bangladesh</p>
+<h1>Building open-source things.</h1>
+<p class="lead">Android apps, AI models and Windows tools, made in the open.</p>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" href="https://github.com/logicsheikh">GitHub</a></div>
+</div></header>
 <main>
-<header>
-<h1>Likhon Sheikh</h1>
-<p>Developer. Open-source projects from Bangladesh.</p>
-</header>
+<section id="projects"><div class="wrap">
 <h2>Projects</h2>
-<div class="cards">
-<a class="card" href="https://github.com/logicsheikh/Shuno"><b>Shuno</b><span>Push-to-talk voice app for meeting strangers</span></a>
-<a class="card" href="https://github.com/logicsheikh/Alo"><b>Alo</b><span>AI model for crypto, forex and trading education</span></a>
-<a class="card" href="https://github.com/logicsheikh/71-AI"><b>71-AI</b><span>Intelligence Born in Bangladesh</span></a>
-<a class="card" href="https://github.com/logicsheikh/RedScreenRescue"><b>RedScreenRescue</b><span>Clean NVIDIA driver reinstall for Windows</span></a>
-</div>
-<h2>Protected photos</h2>
-<p>Private property. <a href="copyright/">View the photos and copyright notice</a>.</p>
-<h2>Contact</h2>
-<p><a href="mailto:logicsheikh@atomicmail.io">logicsheikh@atomicmail.io</a></p>
+<div class="grid">
+<a class="card" href="https://github.com/logicsheikh/Shuno"><h3>Shuno</h3><p>Push-to-talk voice app for meeting strangers.</p><small>Android &rarr;</small></a>
+<a class="card" href="https://github.com/logicsheikh/Alo"><h3>Alo</h3><p>AI model for crypto, forex and trading education.</p><small>AI &rarr;</small></a>
+<a class="card" href="https://github.com/logicsheikh/71-AI"><h3>71-AI</h3><p>Intelligence Born in Bangladesh.</p><small>AI &rarr;</small></a>
+<a class="card" href="https://github.com/logicsheikh/RedScreenRescue"><h3>RedScreenRescue</h3><p>Clean NVIDIA driver reinstall for Windows.</p><small>Windows &rarr;</small></a>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="panel">
+<h2>Get in touch</h2>
+<p class="muted">For work, permission requests or infringement reports.</p>
+<div class="btns"><a class="btn main" href="mailto:logicsheikh@atomicmail.io">Email me</a><a class="btn" href="copyright/">Copyright notice</a></div>
+</div></div></section>
 </main>
-<footer>&copy; 2026 Likhon Sheikh</footer>
+<footer><div class="wrap">&copy; 2026 Likhon Sheikh. Private photos and content are all rights reserved.</div></footer>
 </body>
 </html>
