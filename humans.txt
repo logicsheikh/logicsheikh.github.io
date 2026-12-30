@@ -1,7 +1,7 @@
 /* TEAM */
 Developer: Likhon Sheikh
 Site: https://logicsheikh.github.io
-Contact: logicsheikh@atomicmail.io
+Contact: logicsheikh@atomicmail.io, likhonsheikh@atomicmail.io
 Location: Bangladesh
 
 /* SITE */

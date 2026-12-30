@@ -33,9 +33,10 @@ give rise to a legal claim for damages and other remedies.
 Copyright owner and contact:
 Likhon Sheikh
 logicsheikh@atomicmail.io
+likhonsheikh@atomicmail.io
 https://logicsheikh.github.io/copyright/
 
-To report unauthorized use, email logicsheikh@atomicmail.io with the
-subject "Copyright Notice".
+To report unauthorized use, email logicsheikh@atomicmail.io or
+likhonsheikh@atomicmail.io with the subject "Copyright Notice".
 
 Full policy: https://logicsheikh.github.io/copyright-policy.html
