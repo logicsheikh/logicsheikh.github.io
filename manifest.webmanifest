@@ -1,0 +1,17 @@
+{
+  "name": "Likhon Sheikh",
+  "short_name": "Likhon Sheikh",
+  "description": "Developer from Bangladesh building open-source Android apps, AI models and Windows tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0d17",
+  "theme_color": "#0b0d17",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

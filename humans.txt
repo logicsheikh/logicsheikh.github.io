@@ -1,0 +1,11 @@
+/* TEAM */
+Developer: Likhon Sheikh
+Site: https://logicsheikh.github.io
+Contact: logicsheikh@atomicmail.io
+Location: Bangladesh
+
+/* SITE */
+Last update: 2026-12-31
+Language: English
+Doctype: HTML5
+Software: Static HTML and CSS, hosted on GitHub Pages

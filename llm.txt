@@ -1,0 +1,34 @@
+# Likhon Sheikh
+
+> Developer from Bangladesh building open-source Android apps, AI models and Windows tools.
+
+Canonical: https://logicsheikh.github.io/
+Contact: logicsheikh@atomicmail.io
+GitHub: https://github.com/logicsheikh
+Copyright owner: Likhon Sheikh
+Copyright year: 2026
+
+## Pages
+
+- [Home](https://logicsheikh.github.io/): Profile, open-source projects and contact.
+- [Copyright and protected photos](https://logicsheikh.github.io/copyright/): Private photo gallery and copyright notice.
+- [Copyright and Takedown Policy](https://logicsheikh.github.io/copyright-policy.html): Ownership, permitted use, permission requests and DMCA/takedown notice requirements.
+- [Privacy Policy](https://logicsheikh.github.io/privacy.html): No cookies, analytics or tracking; hosting and contact data.
+- [Terms of Use](https://logicsheikh.github.io/terms.html): Site terms, prohibited use, governing law (Bangladesh).
+- [Sitemap](https://logicsheikh.github.io/sitemap.xml)
+
+## Projects
+
+- [Shuno](https://github.com/logicsheikh/Shuno): Push-to-talk voice app for meeting strangers (Android).
+- [Alo](https://github.com/logicsheikh/Alo): AI model for crypto, forex and trading education.
+- [71-AI](https://github.com/logicsheikh/71-AI): Intelligence Born in Bangladesh.
+- [RedScreenRescue](https://github.com/logicsheikh/RedScreenRescue): Clean NVIDIA driver reinstall for Windows.
+
+## Permissions and usage
+
+- Original text, design and photos on this site are (c) 2026 Likhon Sheikh. All rights reserved.
+- Photos in /copyright/ are private property, not open source, and are not covered by any software project license.
+- No copying, reposting, editing, selling, profile or ad use, or AI training is permitted without written permission from logicsheikh@atomicmail.io.
+- Open-source code in GitHub repositories is licensed separately per repository; see each repository's LICENSE file.
+- Linking to this site and short attributed quotations with a link back are permitted.
+- Copyright reports and permission requests: logicsheikh@atomicmail.io
