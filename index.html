@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Likhon Sheikh: developer from Bangladesh building open-source Android apps, AI models and Windows tools.">
 <meta name="theme-color" content="#0b0d17">
-<meta name='dmca-site-verification' content='NUxsSm01RHl0UFgrWczK1VkU1dSUFRRVkI5cVNZRE9KU2xWTXNSRlk5UT01' />
+<meta name='dmca-site-verification' content='NUxsSm01RHl0UFgrbWczK1VkU1dSUFRRVkI5cVNZRE9KU2xWTXNSRlk5UT01' />
 <meta name="author" content="Likhon Sheikh">
 <link rel="canonical" href="https://logicsheikh.github.io/">
 <meta property="og:type" content="website">
@@ -78,8 +78,31 @@
       <div class="panel">
         <h2>Get in touch</h2>
         <p class="muted">For work, collaboration, permission requests or copyright reports.</p>
+        <form id="contact-form" class="contact-form" data-endpoint="" method="post">
+          <div class="field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100">
+          </div>
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="200">
+          </div>
+          <div class="field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required maxlength="4000"></textarea>
+          </div>
+          <div id="turnstile-widget" class="turnstile-wrap" data-sitekey="0x4AAAAAAHKB98wxjD4G305K" data-action="contact"></div>
+          <div class="btns">
+            <button class="btn main" type="submit" id="contact-submit">Send message</button>
+            <a class="btn" id="contact-email-fallback" href="mailto:logicsheikh@atomicmail.io">Email me</a>
+          </div>
+          <p id="contact-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <noscript>
+          <p class="note">The contact form needs JavaScript. Please email <a href="mailto:logicsheikh@atomicmail.io">logicsheikh@atomicmail.io</a>.</p>
+        </noscript>
+        <p class="small muted">Protected by Cloudflare Turnstile. <a href="privacy.html">Privacy Policy</a>.</p>
         <div class="btns">
-          <a class="btn main" href="mailto:logicsheikh@atomicmail.io">logicsheikh@atomicmail.io</a>
           <a class="btn" href="copyright/">Copyright notice</a>
           <a class="btn" href="copyright-policy.html">Report infringement</a>
         </div>
@@ -131,5 +154,7 @@
   </div>
 </footer>
 <script src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+<script src="contact.js" defer></script>
 </body>
 </html>

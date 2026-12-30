@@ -12,6 +12,12 @@ Personal site of Likhon Sheikh: https://logicsheikh.github.io
 - `404.html` — custom not-found page
 - `style.css` — shared styles for every page
 - `robots.txt`, `sitemap.xml`, `llms.txt`, `llm.txt`, `humans.txt`, `security.txt`, `.well-known/security.txt`
+- `contact-worker/` — Cloudflare Worker that verifies Turnstile tokens for the contact form
+- `contact.js` — contact form and Turnstile widget handling
+
+## Contact form
+
+The form on `index.html` uses Cloudflare Turnstile (sitekey `0x4AAAAAAHKB98wxjD4G305K`). Deploy `contact-worker/` with Wrangler 4.109 or later, then set `data-endpoint` on `#contact-form` in `index.html` to the deployed worker URL. See `contact-worker/README.md`.
 
 ## Adding a photo
 
