@@ -1,0 +1,12 @@
+name = "logicsheikh-contact"
+main = "src/index.js"
+compatibility_date = "2026-12-31"
+workers_dev = true
+
+[vars]
+TURNSTILE_HOSTNAMES = "logicsheikh.github.io"
+ALLOWED_ORIGINS = "https://logicsheikh.github.io"
+
+[env.dev.vars]
+TURNSTILE_HOSTNAMES = "logicsheikh.github.io,localhost,127.0.0.1"
+ALLOWED_ORIGINS = "https://logicsheikh.github.io,http://localhost:8788,http://127.0.0.1:8788"
