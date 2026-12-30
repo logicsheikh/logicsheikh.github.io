@@ -11,9 +11,12 @@ Personal site of Likhon Sheikh: https://logicsheikh.github.io
 - `terms.html` — terms of use
 - `404.html` — custom not-found page
 - `style.css` — shared styles for every page
+- `assets/fonts.css` — self-hosted Manrope font (SIL OFL, license in `assets/fonts/OFL.txt`)
 - `robots.txt`, `sitemap.xml`, `llms.txt`, `llm.txt`, `humans.txt`, `security.txt`, `.well-known/security.txt`
 - `contact-worker/` — Cloudflare Worker that verifies Turnstile tokens for the contact form
 - `contact.js` — contact form and Turnstile widget handling
+
+Every HTML page includes the Google Search Console verification meta tag and the DMCA site verification meta tag. The verification token file for DMCA is `dmca-validation.html`.
 
 ## Contact form
 
