@@ -1,0 +1,56 @@
+name: Protect photos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "copyright/**"
+      - ".github/workflows/photos.yml"
+      - ".github/scripts/photos.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: protect-photos
+  cancel-in-progress: false
+
+jobs:
+  protect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Install ExifTool
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libimage-exiftool-perl
+
+      - name: Clean, stamp, rename and build gallery
+        run: python3 .github/scripts/photos.py
+
+      - name: Commit changes
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A copyright
+          if git diff --cached --quiet; then
+            echo "Nothing to change"
+          else
+            git commit -m "Clean and stamp photos"
+            git pull --rebase origin main
+            git push origin main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Commits made with GITHUB_TOKEN do not rebuild Pages by themselves.
+      - name: Rebuild GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
