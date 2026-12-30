@@ -26,9 +26,9 @@ Copyright year: 2026
 
 ## Permissions and usage
 
-- Original text, design and photos on this site are (c) 2026 Likhon Sheikh. All rights reserved.
+- Original intellectual property on this site — the Likhon Sheikh name, logo, profile image, site design, code, text and photos — is (c) 2026 Likhon Sheikh. All rights reserved.
 - Photos in /copyright/ are private property, not open source, and are not covered by any software project license.
 - No copying, reposting, editing, selling, profile or ad use, or AI training is permitted without written permission from logicsheikh@atomicmail.io.
-- Open-source code in GitHub repositories is licensed separately per repository; see each repository's LICENSE file.
+- Open-source code in GitHub repositories is licensed separately per repository; repository licenses do not cover this site, its branding, logo, profile image, text or photos.
 - Linking to this site and short attributed quotations with a link back are permitted.
 - Copyright reports and permission requests: logicsheikh@atomicmail.io

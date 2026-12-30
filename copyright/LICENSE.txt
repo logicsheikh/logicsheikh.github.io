@@ -1,15 +1,30 @@
 Copyright (c) 2026 Likhon Sheikh. All rights reserved.
 
+This website (https://logicsheikh.github.io/) and its original intellectual
+property are owned by Likhon Sheikh unless stated otherwise, including:
+
+- The Likhon Sheikh name, logo, profile image, likeness and brand identity;
+- The website design, layout, HTML, CSS, scripts and graphics;
+- All written text and project descriptions on the site;
+- Every photograph and image in the copyright/ folder and gallery;
+- Original project names, logos and content in my repositories, excluding
+  third-party trademarks and materials that belong to their owners.
+
 The images in this folder are private property. They are NOT open source
 and are not covered by any license of the owner's software projects.
 
 No copying, downloading for reuse, reposting, editing, selling, or use in
 profiles, ads or AI training is permitted without written permission.
 
-The photographs and this website are protected under applicable copyright
-law, including the Bangladesh Copyright Act, 2023, the Berne Convention
-for the Protection of Literary and Artistic Works, and the Digital
-Millennium Copyright Act (17 U.S.C. section 512) where applicable.
+Software source code in my GitHub repositories is licensed separately in
+each repository. Those licenses do not cover this website, its branding,
+logo, profile image, text, layout, graphics or photos.
+
+The content, brand assets and website are protected under applicable
+copyright and related laws, including the Bangladesh Copyright Act, 2023,
+the Berne Convention for the Protection of Literary and Artistic Works,
+and the Digital Millennium Copyright Act (17 U.S.C. section 512) where
+applicable.
 
 Unauthorized use may be reported to the platform concerned (including
 Facebook, Instagram, TikTok and GitHub) with a takedown request, and may
@@ -19,5 +34,8 @@ Copyright owner and contact:
 Likhon Sheikh
 logicsheikh@atomicmail.io
 https://logicsheikh.github.io/copyright/
+
+To report unauthorized use, email logicsheikh@atomicmail.io with the
+subject "Copyright Notice".
 
 Full policy: https://logicsheikh.github.io/copyright-policy.html

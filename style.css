@@ -112,25 +112,21 @@ summary:focus-visible {
 .brand:hover,
 .footer-brand:hover { text-decoration: none; color: var(--text); }
 .brand-mark {
-  display: grid;
-  place-items: center;
+  display: block;
   flex: none;
   width: 2.1rem;
   height: 2.1rem;
   border-radius: 0.65rem;
-  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
-  color: var(--accent-ink);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  box-shadow: 0 8px 20px -8px rgba(94, 234, 212, 0.7);
+  border: 1px solid rgba(94, 234, 212, 0.35);
+  background: var(--surface-2);
+  object-fit: cover;
+  box-shadow: 0 8px 20px -8px rgba(94, 234, 212, 0.55);
 }
 .footer-brand { margin-bottom: 0.65rem; }
 .footer-brand .brand-mark {
   width: 1.8rem;
   height: 1.8rem;
   border-radius: 0.5rem;
-  font-size: 0.64rem;
   box-shadow: none;
 }
 .nav-links {
@@ -510,6 +506,15 @@ h3 { font-size: 1.08rem; line-height: 1.35; margin-bottom: 0.4rem; }
 .page li { margin-bottom: 0.4rem; }
 .page li::marker { color: var(--accent); }
 .page strong { color: var(--text); }
+.page code,
+.note code {
+  padding: 0.12em 0.35em;
+  border-radius: 0.3rem;
+  background: rgba(94, 234, 212, 0.08);
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.88em;
+}
 .updated { color: var(--faint); font-size: 0.86rem; }
 .note {
   margin: 1.75rem 0;
